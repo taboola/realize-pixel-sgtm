@@ -53,6 +53,7 @@ const JSON = require('JSON');
 const logToConsole = require('logToConsole');
 const getRemoteAddress = require('getRemoteAddress');
 const getRequestHeader = require('getRequestHeader');
+const encodeUriComponent = require('encodeUriComponent');
 
 const accountId = data.accountId;
 const userId = getEventData('user_id');
@@ -171,7 +172,7 @@ const payload = {
 logToConsole('Taboola DCO payload: ' + JSON.stringify(payload));
 
 sendHttpRequest(
-  'https://trc.taboola.com/' + accountId +
+  'https://trc.taboola.com/' + encodeUriComponent(accountId) +
     '/log/3/unip?bulk=true&bulk-ce=dco',
   function(statusCode) {
     if (statusCode >= 200 && statusCode < 300) {
