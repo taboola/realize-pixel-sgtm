@@ -200,6 +200,20 @@ ___SERVER_PERMISSIONS___
       },
       "param": [
         {
+          "key": "remoteAddressAllowed",
+          "value": {
+            "type": 8,
+            "boolean": true
+          }
+        },
+        {
+          "key": "headersAllowed",
+          "value": {
+            "type": 8,
+            "boolean": true
+          }
+        },
+        {
           "key": "requestAccess",
           "value": {
             "type": 1,
