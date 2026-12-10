@@ -77,12 +77,13 @@ if (!tbEvent || !userId) {
 }
 
 // --- Build context ---
+const rawCex = getEventData('cex');
 const context = {
   ce: 'ecomm',
   ui: userId,
   externalId: true,
   gdpr: '' + (getEventData('gdpr') || '0'),
-  cex: getEventData('cex') || 'true'
+  cex: rawCex === undefined || rawCex === null || rawCex === '' ? 'true' : '' + rawCex
 };
 
 const unifiedId = getEventData('unified_id');
