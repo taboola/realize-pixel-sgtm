@@ -1,5 +1,7 @@
 homepage: "www.taboola.com"
 documentation: "https://help.taboola.com/hc/en-us/articles/360033655813-Implementing-the-Taboola-Pixel-Template-for-Google-Tag-Manager"
 versions:
+  - sha: 5c885a5f43822d7724b17f0f65d7388be19ee5dc
+    changeNotes: Fix server-side API usage and permissions, encode account ID, fix price and cex fallbacks
   - sha: aea70ca908e9a9c7d3ef07e98ce85b3e0565364f
     changeNotes: Initial release
