@@ -52,7 +52,7 @@ const getEventData = require('getEventData');
 const JSON = require('JSON');
 const logToConsole = require('logToConsole');
 const getRemoteAddress = require('getRemoteAddress');
-const getUserAgent = require('getUserAgent');
+const getRequestHeader = require('getRequestHeader');
 
 const accountId = data.accountId;
 const userId = getEventData('user_id');
@@ -105,7 +105,7 @@ if (referrer) context.ref = referrer;
 const ip = getRemoteAddress();
 if (ip) context.ip = ip;
 
-const ua = getUserAgent();
+const ua = getRequestHeader('user-agent');
 if (ua) context.userAgent = ua;
 
 // --- Build event ---
