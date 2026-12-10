@@ -157,7 +157,7 @@ else if (tbEvent === 'PURCHASE') {
       return {
         productId: '' + it.item_id,
         quantity: it.quantity || 1,
-        price: '' + it.price || '0'
+        price: '' + (it.price || '0')
       };
     })
   };
